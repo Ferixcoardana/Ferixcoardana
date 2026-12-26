@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-Hi everyone!<br>My name is Ferixco Ardana Wahyudi, and I go by Ferixco.<br>I am a full-stack developer and a mobile developer.
+Hi everyone!<br>My name is Ferixco Ardana Wahyudi, and I go by Ferixco.<br>I am a Full Stack Development, Web Development , Mobile Development , Frontend Development and UI/UX Designer.
 
 
 ## 🌐 Socials:
